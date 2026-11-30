@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "fastshaders",
+  "version": "1.0.0",
+  "name": "FastShaders",
+  "description": "Active un shader Iris et le coupe si les FPS chutent trop.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.fastshaders.FastShadersClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "iris": "*", "sodium": "*" }
+}
